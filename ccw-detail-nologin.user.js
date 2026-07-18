@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         ccw-detail-nologin
-// @version      20260718-1144
+// @version      20260718-1305
 // @description  CCW共创世界不登录访问作品详情。
 // @author       bddjr
 // @namespace    https://bddjr.com/
@@ -8,6 +8,9 @@
 // @homepage     https://github.com/bddjr/ccw-detail-nologin
 // @supportURL   https://github.com/bddjr/ccw-detail-nologin/issues
 // @match        https://www.ccw.site/detail/*
+// @match        https://www.ccw.site/mmo
+// @match        https://www.ccw.site/gamejam/teamDetail
+// @match        https://www.ccw.site/
 // @grant        none
 // @run-at       document-start
 // @icon         https://m.ccw.site/community/images/logo-ccw.png
